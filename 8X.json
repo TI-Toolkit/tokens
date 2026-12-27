@@ -8499,7 +8499,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8514,7 +8514,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8529,7 +8529,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8544,7 +8544,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8559,7 +8559,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8574,7 +8574,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8589,7 +8589,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8604,7 +8604,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8619,7 +8619,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8634,7 +8634,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8649,7 +8649,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8664,7 +8664,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8679,7 +8679,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8694,7 +8694,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8709,7 +8709,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8724,7 +8724,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8735,11 +8735,30 @@
         }
       }
     ],
+    "$7E": [
+      {
+        "since": {
+          "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "9A",
+            "display": "Í",
+            "accessible": "Í"
+          }
+        }
+      }
+    ],
     "$7F": [
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8754,7 +8773,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8769,7 +8788,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8784,7 +8803,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8799,7 +8818,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8814,7 +8833,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8829,7 +8848,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8844,7 +8863,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8859,7 +8878,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8874,7 +8893,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8889,7 +8908,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8904,7 +8923,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8919,7 +8938,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8934,7 +8953,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8949,7 +8968,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8964,7 +8983,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8979,7 +8998,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -8994,7 +9013,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9009,7 +9028,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9024,7 +9043,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9039,7 +9058,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9054,7 +9073,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9069,7 +9088,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9084,7 +9103,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9099,7 +9118,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9114,7 +9133,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9129,7 +9148,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9144,7 +9163,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9163,7 +9182,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9181,7 +9200,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9200,7 +9219,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9218,7 +9237,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9236,7 +9255,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9254,7 +9273,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9272,7 +9291,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9290,7 +9309,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9308,7 +9327,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9326,7 +9345,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9344,7 +9363,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9362,7 +9381,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9380,7 +9399,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9398,7 +9417,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9416,7 +9435,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9430,7 +9449,49 @@
         }
       }
     ],
+    "$AA": [
+      {
+        "since": {
+          "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "C7",
+            "display": "σ",
+            "accessible": "sigma",
+            "variants": [
+              "σ"
+            ]
+          }
+        }
+      }
+    ],
     "$AB": [
+      {
+        "since": {
+          "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "C8",
+            "display": "τ",
+            "accessible": "tau",
+            "variants": [
+              "τ"
+            ]
+          }
+        }
+      },
       {
         "since": {
           "model": "TI-83+",
@@ -9452,6 +9513,26 @@
       {
         "since": {
           "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "C9",
+            "display": "Φ",
+            "accessible": "Phi",
+            "variants": [
+              "Φ"
+            ]
+          }
+        }
+      },
+      {
+        "since": {
+          "model": "TI-83+",
           "os-version": "1.03"
         },
         "langs": {
@@ -9467,6 +9548,26 @@
       }
     ],
     "$AD": [
+      {
+        "since": {
+          "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "CA",
+            "display": "Ω",
+            "accessible": "Omega",
+            "variants": [
+              "Ω"
+            ]
+          }
+        }
+      },
       {
         "since": {
           "model": "TI-83+",
@@ -9489,6 +9590,27 @@
       {
         "since": {
           "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "D8",
+            "display": "p̂",
+            "accessible": "phat",
+            "variants": [
+              "p̂",
+              "ṗ"
+            ]
+          }
+        }
+      },
+      {
+        "since": {
+          "model": "TI-83+",
           "os-version": "1.03"
         },
         "langs": {
@@ -9504,6 +9626,26 @@
       }
     ],
     "$AF": [
+      {
+        "since": {
+          "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "D9",
+            "display": "χ",
+            "accessible": "chi",
+            "variants": [
+              "χ"
+            ]
+          }
+        }
+      },
       {
         "since": {
           "model": "TI-83+",
@@ -9526,6 +9668,27 @@
       {
         "since": {
           "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "DA",
+            "display": "𝙵",
+            "accessible": "|F",
+            "variants": [
+              "𝐅",
+              "|𝐅"
+            ]
+          }
+        }
+      },
+      {
+        "since": {
+          "model": "TI-83+",
           "os-version": "1.03"
         },
         "langs": {
@@ -9538,6 +9701,23 @@
       }
     ],
     "$B1": [
+      {
+        "since": {
+          "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "61",
+            "display": "a",
+            "accessible": "a"
+          }
+        }
+      },
       {
         "since": {
           "model": "TI-83+",
@@ -9556,6 +9736,23 @@
       {
         "since": {
           "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "62",
+            "display": "b",
+            "accessible": "b"
+          }
+        }
+      },
+      {
+        "since": {
+          "model": "TI-83+",
           "os-version": "1.03"
         },
         "langs": {
@@ -9568,6 +9765,23 @@
       }
     ],
     "$B3": [
+      {
+        "since": {
+          "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "63",
+            "display": "c",
+            "accessible": "c"
+          }
+        }
+      },
       {
         "since": {
           "model": "TI-83+",
@@ -9586,6 +9800,23 @@
       {
         "since": {
           "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "64",
+            "display": "d",
+            "accessible": "d"
+          }
+        }
+      },
+      {
+        "since": {
+          "model": "TI-83+",
           "os-version": "1.03"
         },
         "langs": {
@@ -9598,6 +9829,23 @@
       }
     ],
     "$B5": [
+      {
+        "since": {
+          "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "65",
+            "display": "e",
+            "accessible": "e"
+          }
+        }
+      },
       {
         "since": {
           "model": "TI-83+",
@@ -9616,6 +9864,23 @@
       {
         "since": {
           "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "66",
+            "display": "f",
+            "accessible": "f"
+          }
+        }
+      },
+      {
+        "since": {
+          "model": "TI-83+",
           "os-version": "1.03"
         },
         "langs": {
@@ -9628,6 +9893,23 @@
       }
     ],
     "$B7": [
+      {
+        "since": {
+          "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "67",
+            "display": "g",
+            "accessible": "g"
+          }
+        }
+      },
       {
         "since": {
           "model": "TI-83+",
@@ -9646,6 +9928,23 @@
       {
         "since": {
           "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "68",
+            "display": "h",
+            "accessible": "h"
+          }
+        }
+      },
+      {
+        "since": {
+          "model": "TI-83+",
           "os-version": "1.03"
         },
         "langs": {
@@ -9658,6 +9957,23 @@
       }
     ],
     "$B9": [
+      {
+        "since": {
+          "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "69",
+            "display": "i",
+            "accessible": "i"
+          }
+        }
+      },
       {
         "since": {
           "model": "TI-83+",
@@ -9676,6 +9992,42 @@
       {
         "since": {
           "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "6A",
+            "display": "j",
+            "accessible": "j"
+          }
+        }
+      },
+      {
+        "since": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "6B",
+            "display": "k",
+            "accessible": "k"
+          }
+        }
+      }
+    ],
+    "$BB": [
+      {
+        "since": {
+          "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
           "os-version": "1.03"
         },
         "langs": {
@@ -9691,7 +10043,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9706,7 +10058,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9721,7 +10073,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9736,7 +10088,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9751,7 +10103,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9766,7 +10118,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9781,7 +10133,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9796,7 +10148,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9811,7 +10163,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9826,7 +10178,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9841,7 +10193,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9856,7 +10208,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9871,7 +10223,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9886,7 +10238,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9901,7 +10253,7 @@
       {
         "since": {
           "model": "TI-83+",
-          "os-version": "1.03"
+          "os-version": "1.00"
         },
         "langs": {
           "en": {
@@ -9913,6 +10265,23 @@
       }
     ],
     "$CB": [
+      {
+        "since": {
+          "model": "TI-83+",
+          "os-version": "1.00"
+        },
+        "until": {
+          "model": "TI-83+",
+          "os-version": "1.03"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "47617262616765436F6C6C656374",
+            "display": "GarbageCollect",
+            "accessible": "GarbageCollect"
+          }
+        }
+      },
       {
         "since": {
           "model": "TI-83+",
@@ -12054,6 +12423,23 @@
           "model": "TI-84+",
           "os-version": "0.01"
         },
+        "until": {
+          "model": "TI-84+",
+          "os-version": "0.46"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "5A5175616472616E7431",
+            "display": "ZQuadrant1",
+            "accessible": "ZQuadrant1"
+          }
+        }
+      },
+      {
+        "since": {
+          "model": "TI-84+",
+          "os-version": "0.46"
+        },
         "langs": {
           "en": {
             "ti-ascii": "4F70656E4C696228",
@@ -12068,6 +12454,23 @@
         "since": {
           "model": "TI-84+",
           "os-version": "0.01"
+        },
+        "until": {
+          "model": "TI-84+",
+          "os-version": "0.46"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "4D616E75616C2D46697420",
+            "display": "Manual-Fit ",
+            "accessible": "Manual-Fit "
+          }
+        }
+      },
+      {
+        "since": {
+          "model": "TI-84+",
+          "os-version": "0.46"
         },
         "until": {
           "model": "TI-84+CE",
@@ -12099,6 +12502,40 @@
       {
         "since": {
           "model": "TI-84+",
+          "os-version": "0.01"
+        },
+        "until": {
+          "model": "TI-84+",
+          "os-version": "0.46"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "4F70656E4C696228",
+            "display": "OpenLib(",
+            "accessible": "OpenLib("
+          }
+        }
+      },
+      {
+        "since": {
+          "model": "TI-84+",
+          "os-version": "0.46"
+        },
+        "until": {
+          "model": "TI-84+",
+          "os-version": "2.30"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "5A5175616472616E7431",
+            "display": "ZQuadrant1",
+            "accessible": "ZQuadrant1"
+          }
+        }
+      },
+      {
+        "since": {
+          "model": "TI-84+",
           "os-version": "2.30"
         },
         "langs": {
@@ -12111,6 +12548,40 @@
       }
     ],
     "$14": [
+      {
+        "since": {
+          "model": "TI-84+",
+          "os-version": "0.01"
+        },
+        "until": {
+          "model": "TI-84+",
+          "os-version": "0.46"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "457865634C6962",
+            "display": "ExecLib",
+            "accessible": "ExecLib"
+          }
+        }
+      },
+      {
+        "since": {
+          "model": "TI-84+",
+          "os-version": "0.46"
+        },
+        "until": {
+          "model": "TI-84+",
+          "os-version": "2.30"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "4D616E75616C2D46697420",
+            "display": "Manual-Fit ",
+            "accessible": "Manual-Fit "
+          }
+        }
+      },
       {
         "since": {
           "model": "TI-84+",
@@ -12134,6 +12605,23 @@
       {
         "since": {
           "model": "TI-84+",
+          "os-version": "0.01"
+        },
+        "until": {
+          "model": "TI-84+",
+          "os-version": "2.30"
+        },
+        "langs": {
+          "en": {
+            "ti-ascii": "54727920416761696E",
+            "display": "Try Again",
+            "accessible": "Try Again"
+          }
+        }
+      },
+      {
+        "since": {
+          "model": "TI-84+",
           "os-version": "2.30"
         },
         "langs": {
@@ -12149,7 +12637,7 @@
       {
         "since": {
           "model": "TI-84+",
-          "os-version": "0.46"
+          "os-version": "2.30"
         },
         "langs": {
           "en": {

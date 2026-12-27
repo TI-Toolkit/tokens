@@ -6097,7 +6097,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="8A" display="Á">
 					<accessible>Á</accessible>
@@ -6108,7 +6108,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="8B" display="À">
 					<accessible>À</accessible>
@@ -6119,7 +6119,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="8C" display="Â">
 					<accessible>Â</accessible>
@@ -6130,7 +6130,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="8D" display="Ä">
 					<accessible>Ä</accessible>
@@ -6141,7 +6141,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="8E" display="á">
 					<accessible>á</accessible>
@@ -6152,7 +6152,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="8F" display="à">
 					<accessible>à</accessible>
@@ -6163,7 +6163,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="90" display="â">
 					<accessible>â</accessible>
@@ -6174,7 +6174,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="91" display="ä">
 					<accessible>ä</accessible>
@@ -6185,7 +6185,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="92" display="É">
 					<accessible>É</accessible>
@@ -6196,7 +6196,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="93" display="È">
 					<accessible>È</accessible>
@@ -6207,7 +6207,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="94" display="Ê">
 					<accessible>Ê</accessible>
@@ -6218,7 +6218,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="95" display="Ë">
 					<accessible>Ë</accessible>
@@ -6229,7 +6229,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="96" display="é">
 					<accessible>é</accessible>
@@ -6240,7 +6240,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="97" display="è">
 					<accessible>è</accessible>
@@ -6251,7 +6251,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="98" display="ê">
 					<accessible>ê</accessible>
@@ -6262,10 +6262,25 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="99" display="ë">
 					<accessible>ë</accessible>
+				</lang>
+			</version>
+		</token>
+		<token value="$7E">
+			<version>
+				<since>
+					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="9A" display="Í">
+					<accessible>Í</accessible>
 				</lang>
 			</version>
 		</token>
@@ -6273,7 +6288,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="9B" display="Ì">
 					<accessible>Ì</accessible>
@@ -6284,7 +6299,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="9C" display="Î">
 					<accessible>Î</accessible>
@@ -6295,7 +6310,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="9D" display="Ï">
 					<accessible>Ï</accessible>
@@ -6306,7 +6321,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="9E" display="í">
 					<accessible>í</accessible>
@@ -6317,7 +6332,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="9F" display="ì">
 					<accessible>ì</accessible>
@@ -6328,7 +6343,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="A0" display="î">
 					<accessible>î</accessible>
@@ -6339,7 +6354,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="A1" display="ï">
 					<accessible>ï</accessible>
@@ -6350,7 +6365,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="A2" display="Ó">
 					<accessible>Ó</accessible>
@@ -6361,7 +6376,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="A3" display="Ò">
 					<accessible>Ò</accessible>
@@ -6372,7 +6387,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="A4" display="Ô">
 					<accessible>Ô</accessible>
@@ -6383,7 +6398,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="A5" display="Ö">
 					<accessible>Ö</accessible>
@@ -6394,7 +6409,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="A6" display="ó">
 					<accessible>ó</accessible>
@@ -6405,7 +6420,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="A7" display="ò">
 					<accessible>ò</accessible>
@@ -6416,7 +6431,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="A8" display="ô">
 					<accessible>ô</accessible>
@@ -6427,7 +6442,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="A9" display="ö">
 					<accessible>ö</accessible>
@@ -6438,7 +6453,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="AA" display="Ú">
 					<accessible>Ú</accessible>
@@ -6449,7 +6464,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="AB" display="Ù">
 					<accessible>Ù</accessible>
@@ -6460,7 +6475,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="AC" display="Û">
 					<accessible>Û</accessible>
@@ -6471,7 +6486,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="AD" display="Ü">
 					<accessible>Ü</accessible>
@@ -6482,7 +6497,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="AE" display="ú">
 					<accessible>ú</accessible>
@@ -6493,7 +6508,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="AF" display="ù">
 					<accessible>ù</accessible>
@@ -6504,7 +6519,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="B0" display="û">
 					<accessible>û</accessible>
@@ -6515,7 +6530,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="B1" display="ü">
 					<accessible>ü</accessible>
@@ -6526,7 +6541,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="B2" display="Ç">
 					<accessible>Ç</accessible>
@@ -6537,7 +6552,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="B3" display="ç">
 					<accessible>ç</accessible>
@@ -6548,7 +6563,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="B4" display="Ñ">
 					<accessible>Ñ</accessible>
@@ -6559,7 +6574,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="B5" display="ñ">
 					<accessible>ñ</accessible>
@@ -6570,7 +6585,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="B6" display="´">
 					<accessible>|&apos;</accessible>
@@ -6583,7 +6598,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="B7" display="`">
 					<accessible>|`</accessible>
@@ -6595,7 +6610,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="B8" display="¨">
 					<accessible>|:</accessible>
@@ -6608,7 +6623,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="B9" display="¿">
 					<accessible>|?</accessible>
@@ -6620,7 +6635,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="BA" display="¡">
 					<accessible>|!</accessible>
@@ -6632,7 +6647,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="BB" display="α">
 					<accessible>alpha</accessible>
@@ -6644,7 +6659,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="BC" display="β">
 					<accessible>beta</accessible>
@@ -6656,7 +6671,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="BD" display="γ">
 					<accessible>gamma</accessible>
@@ -6668,7 +6683,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="BE" display="Δ">
 					<accessible>Delta</accessible>
@@ -6680,7 +6695,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="BF" display="δ">
 					<accessible>delta</accessible>
@@ -6692,7 +6707,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="C0" display="ε">
 					<accessible>epsilon</accessible>
@@ -6704,7 +6719,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="C2" display="λ">
 					<accessible>lambda</accessible>
@@ -6716,7 +6731,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="C3" display="μ">
 					<accessible>mu</accessible>
@@ -6728,7 +6743,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="C4" display="π">
 					<accessible>greek_pi</accessible>
@@ -6740,7 +6755,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="C5" display="ρ">
 					<accessible>rho</accessible>
@@ -6752,7 +6767,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="C6" display="Σ">
 					<accessible>Sigma</accessible>
@@ -6760,7 +6775,37 @@
 				</lang>
 			</version>
 		</token>
+		<token value="$AA">
+			<version>
+				<since>
+					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="C7" display="σ">
+					<accessible>sigma</accessible>
+					<variant>σ</variant>
+				</lang>
+			</version>
+		</token>
 		<token value="$AB">
+			<version>
+				<since>
+					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="C8" display="τ">
+					<accessible>tau</accessible>
+					<variant>τ</variant>
+				</lang>
+			</version>
 			<version>
 				<since>
 					<model>TI-83+</model>
@@ -6776,6 +6821,20 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="C9" display="Φ">
+					<accessible>Phi</accessible>
+					<variant>Φ</variant>
+				</lang>
+			</version>
+			<version>
+				<since>
+					<model>TI-83+</model>
 					<os-version>1.03</os-version>
 				</since>
 				<lang code="en" ti-ascii="CA" display="Ω">
@@ -6785,6 +6844,20 @@
 			</version>
 		</token>
 		<token value="$AD">
+			<version>
+				<since>
+					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="CA" display="Ω">
+					<accessible>Omega</accessible>
+					<variant>Ω</variant>
+				</lang>
+			</version>
 			<version>
 				<since>
 					<model>TI-83+</model>
@@ -6801,6 +6874,21 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="D8" display="p̂">
+					<accessible>phat</accessible>
+					<variant>p̂</variant>
+					<variant>ṗ</variant>
+				</lang>
+			</version>
+			<version>
+				<since>
+					<model>TI-83+</model>
 					<os-version>1.03</os-version>
 				</since>
 				<lang code="en" ti-ascii="D9" display="χ">
@@ -6810,6 +6898,20 @@
 			</version>
 		</token>
 		<token value="$AF">
+			<version>
+				<since>
+					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="D9" display="χ">
+					<accessible>chi</accessible>
+					<variant>χ</variant>
+				</lang>
+			</version>
 			<version>
 				<since>
 					<model>TI-83+</model>
@@ -6826,6 +6928,21 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="DA" display="𝙵">
+					<accessible>|F</accessible>
+					<variant>𝐅</variant>
+					<variant>|𝐅</variant>
+				</lang>
+			</version>
+			<version>
+				<since>
+					<model>TI-83+</model>
 					<os-version>1.03</os-version>
 				</since>
 				<lang code="en" ti-ascii="61" display="a">
@@ -6834,6 +6951,19 @@
 			</version>
 		</token>
 		<token value="$B1">
+			<version>
+				<since>
+					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="61" display="a">
+					<accessible>a</accessible>
+				</lang>
+			</version>
 			<version>
 				<since>
 					<model>TI-83+</model>
@@ -6848,6 +6978,19 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="62" display="b">
+					<accessible>b</accessible>
+				</lang>
+			</version>
+			<version>
+				<since>
+					<model>TI-83+</model>
 					<os-version>1.03</os-version>
 				</since>
 				<lang code="en" ti-ascii="63" display="c">
@@ -6856,6 +6999,19 @@
 			</version>
 		</token>
 		<token value="$B3">
+			<version>
+				<since>
+					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="63" display="c">
+					<accessible>c</accessible>
+				</lang>
+			</version>
 			<version>
 				<since>
 					<model>TI-83+</model>
@@ -6870,6 +7026,19 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="64" display="d">
+					<accessible>d</accessible>
+				</lang>
+			</version>
+			<version>
+				<since>
+					<model>TI-83+</model>
 					<os-version>1.03</os-version>
 				</since>
 				<lang code="en" ti-ascii="65" display="e">
@@ -6878,6 +7047,19 @@
 			</version>
 		</token>
 		<token value="$B5">
+			<version>
+				<since>
+					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="65" display="e">
+					<accessible>e</accessible>
+				</lang>
+			</version>
 			<version>
 				<since>
 					<model>TI-83+</model>
@@ -6892,6 +7074,19 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="66" display="f">
+					<accessible>f</accessible>
+				</lang>
+			</version>
+			<version>
+				<since>
+					<model>TI-83+</model>
 					<os-version>1.03</os-version>
 				</since>
 				<lang code="en" ti-ascii="67" display="g">
@@ -6900,6 +7095,19 @@
 			</version>
 		</token>
 		<token value="$B7">
+			<version>
+				<since>
+					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="67" display="g">
+					<accessible>g</accessible>
+				</lang>
+			</version>
 			<version>
 				<since>
 					<model>TI-83+</model>
@@ -6914,6 +7122,19 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="68" display="h">
+					<accessible>h</accessible>
+				</lang>
+			</version>
+			<version>
+				<since>
+					<model>TI-83+</model>
 					<os-version>1.03</os-version>
 				</since>
 				<lang code="en" ti-ascii="69" display="i">
@@ -6922,6 +7143,19 @@
 			</version>
 		</token>
 		<token value="$B9">
+			<version>
+				<since>
+					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="69" display="i">
+					<accessible>i</accessible>
+				</lang>
+			</version>
 			<version>
 				<since>
 					<model>TI-83+</model>
@@ -6936,8 +7170,36 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="6A" display="j">
+					<accessible>j</accessible>
+				</lang>
+			</version>
+			<version>
+				<since>
+					<model>TI-83+</model>
 					<os-version>1.03</os-version>
 				</since>
+				<lang code="en" ti-ascii="6B" display="k">
+					<accessible>k</accessible>
+				</lang>
+			</version>
+		</token>
+		<token value="$BB">
+			<version>
+				<since>
+					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
 				<lang code="en" ti-ascii="6B" display="k">
 					<accessible>k</accessible>
 				</lang>
@@ -6947,7 +7209,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="6C" display="l">
 					<accessible>l</accessible>
@@ -6958,7 +7220,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="6D" display="m">
 					<accessible>m</accessible>
@@ -6969,7 +7231,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="6E" display="n">
 					<accessible>n</accessible>
@@ -6980,7 +7242,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="6F" display="o">
 					<accessible>o</accessible>
@@ -6991,7 +7253,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="70" display="p">
 					<accessible>p</accessible>
@@ -7002,7 +7264,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="71" display="q">
 					<accessible>q</accessible>
@@ -7013,7 +7275,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="72" display="r">
 					<accessible>r</accessible>
@@ -7024,7 +7286,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="73" display="s">
 					<accessible>s</accessible>
@@ -7035,7 +7297,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="74" display="t">
 					<accessible>t</accessible>
@@ -7046,7 +7308,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="75" display="u">
 					<accessible>u</accessible>
@@ -7057,7 +7319,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="76" display="v">
 					<accessible>v</accessible>
@@ -7068,7 +7330,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="77" display="w">
 					<accessible>w</accessible>
@@ -7079,7 +7341,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="78" display="x">
 					<accessible>x</accessible>
@@ -7090,7 +7352,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="79" display="y">
 					<accessible>y</accessible>
@@ -7101,7 +7363,7 @@
 			<version>
 				<since>
 					<model>TI-83+</model>
-					<os-version>1.03</os-version>
+					<os-version>1.00</os-version>
 				</since>
 				<lang code="en" ti-ascii="7A" display="z">
 					<accessible>z</accessible>
@@ -7109,6 +7371,19 @@
 			</version>
 		</token>
 		<token value="$CB">
+			<version>
+				<since>
+					<model>TI-83+</model>
+					<os-version>1.00</os-version>
+				</since>
+				<until>
+					<model>TI-83+</model>
+					<os-version>1.03</os-version>
+				</until>
+				<lang code="en" ti-ascii="47617262616765436F6C6C656374" display="GarbageCollect">
+					<accessible>GarbageCollect</accessible>
+				</lang>
+			</version>
 			<version>
 				<since>
 					<model>TI-83+</model>
@@ -8640,6 +8915,19 @@
 					<model>TI-84+</model>
 					<os-version>0.01</os-version>
 				</since>
+				<until>
+					<model>TI-84+</model>
+					<os-version>0.46</os-version>
+				</until>
+				<lang code="en" ti-ascii="5A5175616472616E7431" display="ZQuadrant1">
+					<accessible>ZQuadrant1</accessible>
+				</lang>
+			</version>
+			<version>
+				<since>
+					<model>TI-84+</model>
+					<os-version>0.46</os-version>
+				</since>
 				<lang code="en" ti-ascii="4F70656E4C696228" display="OpenLib(">
 					<accessible>OpenLib(</accessible>
 				</lang>
@@ -8650,6 +8938,19 @@
 				<since>
 					<model>TI-84+</model>
 					<os-version>0.01</os-version>
+				</since>
+				<until>
+					<model>TI-84+</model>
+					<os-version>0.46</os-version>
+				</until>
+				<lang code="en" ti-ascii="4D616E75616C2D46697420" display="Manual-Fit&#032;">
+					<accessible>Manual-Fit&#032;</accessible>
+				</lang>
+			</version>
+			<version>
+				<since>
+					<model>TI-84+</model>
+					<os-version>0.46</os-version>
 				</since>
 				<until>
 					<model>TI-84+CE</model>
@@ -8673,6 +8974,32 @@
 			<version>
 				<since>
 					<model>TI-84+</model>
+					<os-version>0.01</os-version>
+				</since>
+				<until>
+					<model>TI-84+</model>
+					<os-version>0.46</os-version>
+				</until>
+				<lang code="en" ti-ascii="4F70656E4C696228" display="OpenLib(">
+					<accessible>OpenLib(</accessible>
+				</lang>
+			</version>
+			<version>
+				<since>
+					<model>TI-84+</model>
+					<os-version>0.46</os-version>
+				</since>
+				<until>
+					<model>TI-84+</model>
+					<os-version>2.30</os-version>
+				</until>
+				<lang code="en" ti-ascii="5A5175616472616E7431" display="ZQuadrant1">
+					<accessible>ZQuadrant1</accessible>
+				</lang>
+			</version>
+			<version>
+				<since>
+					<model>TI-84+</model>
 					<os-version>2.30</os-version>
 				</since>
 				<lang code="en" ti-ascii="696E765428" display="invT(">
@@ -8681,6 +9008,32 @@
 			</version>
 		</token>
 		<token value="$14">
+			<version>
+				<since>
+					<model>TI-84+</model>
+					<os-version>0.01</os-version>
+				</since>
+				<until>
+					<model>TI-84+</model>
+					<os-version>0.46</os-version>
+				</until>
+				<lang code="en" ti-ascii="457865634C6962" display="ExecLib">
+					<accessible>ExecLib</accessible>
+				</lang>
+			</version>
+			<version>
+				<since>
+					<model>TI-84+</model>
+					<os-version>0.46</os-version>
+				</since>
+				<until>
+					<model>TI-84+</model>
+					<os-version>2.30</os-version>
+				</until>
+				<lang code="en" ti-ascii="4D616E75616C2D46697420" display="Manual-Fit&#032;">
+					<accessible>Manual-Fit&#032;</accessible>
+				</lang>
+			</version>
 			<version>
 				<since>
 					<model>TI-84+</model>
@@ -8698,6 +9051,19 @@
 			<version>
 				<since>
 					<model>TI-84+</model>
+					<os-version>0.01</os-version>
+				</since>
+				<until>
+					<model>TI-84+</model>
+					<os-version>2.30</os-version>
+				</until>
+				<lang code="en" ti-ascii="54727920416761696E" display="Try Again">
+					<accessible>Try Again</accessible>
+				</lang>
+			</version>
+			<version>
+				<since>
+					<model>TI-84+</model>
 					<os-version>2.30</os-version>
 				</since>
 				<lang code="en" ti-ascii="4C696E52656754496E7420" display="LinRegTInt&#032;">
@@ -8709,7 +9075,7 @@
 			<version>
 				<since>
 					<model>TI-84+</model>
-					<os-version>0.46</os-version>
+					<os-version>2.30</os-version>
 				</since>
 				<lang code="en" ti-ascii="4D616E75616C2D46697420" display="Manual-Fit&#032;">
 					<accessible>Manual-Fit&#032;</accessible>
